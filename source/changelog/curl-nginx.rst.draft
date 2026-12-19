@@ -1,0 +1,9 @@
+Added
+-----
+
+* Like Uberspace 8, Uberspace 7 now supports post-quantum cryptography (PQC) for HTTPS key exchange. Our updated nginx now uses a newer version of OpenSSL and can negotiate the hybrid TLS 1.3 group ``X25519MLKEM768`` with compatible clients. HTTP/2 is also available again.
+
+Changed
+-------
+
+* Running ``curl`` on the command line now gives you the latest curl with the latest OpenSSL. We added our own curl build to your ``PATH`` ahead of the system version. Previously, we used it only for PHP. Scripts that call ``/usr/bin/curl`` directly still use the older curl and OpenSSL versions.
