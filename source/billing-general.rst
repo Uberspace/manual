@@ -201,9 +201,7 @@ Borrowing money
 ===============
 
 Once your account has been deactivated, you can reactivate it by borrowing money
-in the `web interface <dashboard_>`_. Please return the money after you
-transferred additional funds. We do not automatically deduct it from your
-balance. Also, note that you cannot borrow additional money if you already owe us.
+in the `web interface <dashboard_>`_. Borrowed money will be automatically deducted from your next top up. Also, note that you cannot borrow additional money if you already owe us.
 
 Cancelation
 -----------
